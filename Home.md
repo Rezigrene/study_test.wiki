@@ -33,5 +33,10 @@ Welcome to the study_test wiki!
     console.log('test');
     </script>
 
+
+	코드를 테스트 하자
+		한블럭 들어감
+	완료.
+
 [헤더연결테스트](https://github.com/Rezigrene/study_test/wiki#6)
 >음??
