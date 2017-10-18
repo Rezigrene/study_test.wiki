@@ -42,7 +42,8 @@ Welcome to the study_test wiki!
 
 위키도 버전관리되나...?
 웹페이지에서 직접 추가한버전
+ 
 웹페이지에서 각기 작업하면
-어떻게 될까.
+테스트 해보자.
 [헤더연결테스트](https://github.com/Rezigrene/study_test/wiki#6)
 >음??
