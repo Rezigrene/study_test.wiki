@@ -27,5 +27,7 @@ Welcome to the study_test wiki!
     이게 코드블럭인가
     음...
 
-
+<script>
+console.log('test');
+</script>
 >음??
