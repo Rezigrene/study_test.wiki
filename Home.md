@@ -38,5 +38,8 @@ Welcome to the study_test wiki!
 		한블럭 들어감
 	완료.
 
+
+위키도 버전관리되나...?
+
 [헤더연결테스트](https://github.com/Rezigrene/study_test/wiki#6)
 >음??
