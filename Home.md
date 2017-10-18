@@ -31,5 +31,5 @@ Welcome to the study_test wiki!
     console.log('test');
     </script>
 
-
+[헤더연결테스트](https://github.com/Rezigrene/study_test/wiki#6)
 >음??
